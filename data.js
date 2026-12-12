@@ -6,8 +6,8 @@ window.SITE = {
   // ---- যোগাযোগ ----
   whatsapp: "8801XXXXXXXXX",            // দেশের কোডসহ, + বা স্পেস ছাড়া (দান/যোগাযোগের মেসেজ এখানে যাবে)
   phone: "",                            // দেখানোর ফোন, যেমন "+8801XXXXXXXXX"
-  email: "info@yourorg.org",
-  address: { bn: "আপনার গ্রাম, উপজেলা, জেলা", en: "Your village, Upazila, District" },
+  email: "foundation.shekor@gmail.com",
+  address: { bn: "গ্রাম: বড়দৈল, উপজেলা: কচুয়া, জেলা: চাঁদপুর", en: "Village: Borodoil, Upazila: Kachua, District: Chandpur" },
   facebook: "", youtube: "", linkedin: "",   // লিংক দিলে ফুটারে আইকন আসবে
   regNo: "",                            // নিবন্ধন নম্বর (থাকলে হিরোতে দেখাবে)
   videoId: "",                          // YouTube ভিডিওর ID (লিংকের v= এর পরের অংশ)। ফাঁকা থাকলে ভিডিও অংশ লুকাবে
