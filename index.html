@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>শেকড় | একটি সামাজিক সংগঠন</title>
-<meta name="claude:search" content="Bilingual Bengali and English website for Shekor, a new village development organisation focused on education and livelihood skills. Bento cards, dark and light mode, colour and style choices (classic, futuristic, AI), news articles, WhatsApp, QR share and contact form. Similar to a modern NGO landing page.">
+<title>শেকড় | Village Development Organisation</title>
 <meta name="theme-color" content="#0d0f0e">
+<meta name="description" content="শেকড় – গ্রামের শিক্ষা ও কর্মসংস্থানের জন্য কাজ করা সামাজিক উন্নয়ন সংস্থা। Shekor – village development organisation.">
+<link rel="icon" href="images/logo.png">
+<!-- শেয়ার প্রিভিউ (WhatsApp/Facebook): নিচের YOUR-SITE জায়গায় নিজের সাইটের ঠিকানা বসান -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="শেকড় | Shekor">
+<meta property="og:description" content="শেকড় হোক শক্তি, স্বপ্ন হোক গন্তব্য।">
+<meta property="og:image" content="https://YOUR-SITE/images/logo.png">
+<meta property="og:url" content="https://YOUR-SITE/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600&family=Manrope:wght@200;400;500;700&display=swap" rel="stylesheet">
@@ -29,7 +37,7 @@ try{
 }catch(e){}
 </script>
 <style>
-:root{--a-dark:#5fd0a0;--a-light:#1f4d3a;--bg:#0d0f0e;--ink:#ecece8;--soft:#9ba09d;--line:#252a28;--panel:#151918;--on-accent:#0d0f0e;--accent:var(--a-dark);--glow:color-mix(in srgb,var(--accent) 14%,transparent);color-scheme:dark}
+:root{--a-dark:#6bd14e;--a-light:#2f8f22;--bg:#0d0f0e;--ink:#ecece8;--soft:#9ba09d;--line:#252a28;--panel:#151918;--on-accent:#0d0f0e;--accent:var(--a-dark);--glow:color-mix(in srgb,var(--accent) 14%,transparent);color-scheme:dark}
 :root[data-theme="light"]{--bg:#fafafa;--ink:#141414;--soft:#666;--line:#e3e3e0;--panel:#fff;--on-accent:#fff;--accent:var(--a-light);--glow:color-mix(in srgb,var(--accent) 10%,transparent);color-scheme:light}
 :root[data-accent="blue"]{--a-dark:#6ab0ff;--a-light:#1d4ed8}
 :root[data-accent="gold"]{--a-dark:#f0b44c;--a-light:#8a5a00}
@@ -363,10 +371,12 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
 .vals h3{font-size:1.1rem;margin:6px 0}
 .ico{font-size:1.8rem}
+.hlogo{flex:none;width:clamp(120px,24vw,210px);height:auto;background:#fff;border-radius:22px;padding:10px;box-shadow:0 0 40px var(--glow)}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<div class="loader" id="loader"><div><span>শেকড়</span><i></i></div></div>
+<div class="loader" id="loader"><div><span>শেকড়</span><i></i></div></div>
 <div class="orb o1" id="o1"></div><div class="orb o2" id="o2"></div>
 <canvas id="nn" aria-hidden="true"></canvas>
 <div id="progress"></div>
@@ -375,7 +385,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <div class="bar" id="bar">
   <div class="wrap">
     <header>
-      <a class="mark" href="#top">শেকড়</a>
+      <a class="mark" href="#top">শেকড়</a>
       <nav>
         <div class="menu" id="menu"><a href="#about" data-bn="আমাদের কথা">About</a><a href="#work" data-bn="আমাদের কাজ">Our work</a><a href="#gallery" data-bn="ছবি">Gallery</a><a href="#articles" data-nav="articles" data-bn="খবর">News</a><a href="#support" data-bn="পাশে দাঁড়ান">Support</a><a href="#contact" data-bn="যোগাযোগ">Contact</a></div>
         <div class="pal-wrap">
@@ -384,7 +394,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           </button>
           <div class="pal" id="pal" hidden>
             <div class="dots">
-              <button type="button" data-accent="green" style="background:#5fd0a0" aria-label="Green"></button>
+              <button type="button" data-accent="green" style="background:#6bd14e" aria-label="Green"></button>
               <button type="button" data-accent="blue" style="background:#6ab0ff" aria-label="Blue"></button>
               <button type="button" data-accent="gold" style="background:#f0b44c" aria-label="Gold"></button>
               <button type="button" data-accent="rose" style="background:#ff7a9c" aria-label="Rose"></button>
@@ -414,15 +424,15 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   <main id="top">
     <div class="hero">
       <div class="id reveal">
-        <div class="avatar"><span>শ</span></div>
+        <img class="hlogo" src="images/logo.png" alt="শেকড় লোগো / Shekor logo" onerror="this.remove()">
         <div>
-          <h1>শেকড়</h1>
+          <h1>শেকড়</h1>
           <p class="role"><span id="typed">Village Development</span><span class="caret"></span></p>
         </div>
       </div>
       <div class="tag reveal" style="--d:.1s">
         <span data-bn="শিক্ষা | কর্মসংস্থান | দক্ষতা | আত্মনির্ভর গ্রাম">Education | Livelihood | Skills | Self-reliant villages</span>
-        <span data-bn="গ্রামের উন্নয়নে, সবাই মিলে।">Developing villages, together.</span>
+        <span data-bn="শেকড় হোক শক্তি, স্বপ্ন হোক গন্তব্য।">Let roots be our strength, let dreams be our destination.</span>
       </div>
       <div class="reveal" style="--d:.2s"><div class="links">
           <a data-link="whatsapp" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
@@ -441,13 +451,13 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <div class="bento">
       <section class="card c4 reveal" id="about" data-tilt>
         <h2 data-bn="আমাদের কথা">About</h2>
-        <p data-bn="শেকড় গ্রামভিত্তিক একটি নতুন সামাজিক উন্নয়ন সংগঠন। আমরা আগে গ্রামের মানুষের কথা শুনি, তারপর তাদের সঙ্গে মিলে স্থায়ী সমাধান গড়ি।">Shekor is a new village-based social development organisation. We listen to village people first, then build lasting solutions with them.</p>
+        <p data-bn="শেকড় গ্রামভিত্তিক একটি নতুন সামাজিক উন্নয়ন সংগঠন। আমরা আগে গ্রামের মানুষের কথা শুনি, তারপর তাদের সঙ্গে মিলে স্থায়ী সমাধান গড়ি।">Shekor is a new village-based social development organisation. We listen to village people first, then build lasting solutions with them.</p>
         <p data-bn="আমরা সদ্য যাত্রা শুরু করছি। শিক্ষা এবং কর্মসংস্থান ও দক্ষতা আমাদের প্রথম দুই কাজ।">We are just starting out. Education and livelihood skills are our first two focus areas.</p>
         <p data-bn="আপনার সহযোগিতা আমাদের প্রথম পদক্ষেপকে শক্ত করবে।">Your support will make our first steps strong.</p>
       </section>
       <div class="card c2 stat reveal" style="--d:.1s" data-tilt>
         <div class="num"><span data-count="2" data-dec="0">2</span></div>
-        <div class="lbl" data-bn="মূল কাজ">Core focus</div>
+        <div class="lbl" data-bn="মূল কাজের ক্ষেত্র">Core focus areas</div>
       </div>
 
       <section class="card c3 reveal" id="vision" data-tilt>
@@ -476,7 +486,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <section class="card c3 reveal" data-tilt>
         <h2 data-bn="আমাদের যাত্রা">Our journey</h2>
         <ol class="cj">
-          <li class="now"><div class="when" data-bn="২০২৬">2026</div><h3 data-bn="র যাত্রা শুরু">Shekor begins</h3><div class="org" data-bn="গ্রামের মানুষের সঙ্গে কথা বলা">Talking with village people</div></li>
+          <li class="now"><div class="when" data-bn="২০২৬">2026</div><h3 data-bn="শেকড়ের যাত্রা শুরু">Shekor begins</h3><div class="org" data-bn="গ্রামের মানুষের সঙ্গে কথা বলা">Talking with village people</div></li>
           <li><div class="when" data-bn="পরবর্তী ধাপ">Next</div><h3 data-bn="প্রথম শিক্ষাকেন্দ্র ও প্রশিক্ষণ">First learning centre & skill training</h3></li>
           <li><div class="when" data-bn="ভবিষ্যতে">Later</div><h3 data-bn="স্বাস্থ্য, নারী ক্ষমতায়ন, বিশুদ্ধ পানি">Health, women’s empowerment, clean water</h3></li>
         </ol>
@@ -486,8 +496,10 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="chips"><span class="now" data-bn="শিক্ষা">Education</span><span class="now" data-bn="দক্ষতা">Skills</span><span data-bn="স্বাস্থ্য ও পুষ্টি">Health & nutrition</span><span data-bn="নারী ক্ষমতায়ন">Women’s empowerment</span><span data-bn="বিশুদ্ধ পানি">Clean water</span><span data-bn="পরিবেশ">Environment</span></div>
       </section>
 
-      <!-- Achievements and Fundraising target stay hidden until filled (add an <li> / data-achieved + data-target) -->
-      <section class="card c3 reveal" id="achievements" data-tilt><h2 data-bn="অর্জন">Achievements</h2><ul class="ach"></ul></section>
+      <!-- অর্জন ও অনুদান-লক্ষ্য কার্ড ফাঁকা থাকলে লুকিয়ে থাকবে। অনুদান-লক্ষ্য দেখাতে নিচের data-achieved (এ পর্যন্ত পাওয়া) ও data-target (লক্ষ্য) এ সংখ্যা দিন, যেমন data-achieved="25000" data-target="100000" -->
+      <section class="card c3 reveal" id="achievements" data-tilt><h2 data-bn="অর্জন">Achievements</h2><!-- অর্জন যোগ করতে নিচের লাইনটি কপি করে <ul> এর ভেতরে বসান:
+        <li><span class="y">2027</span><div><b>অর্জনের নাম</b><span>ছোট বিবরণ</span></div></li> -->
+        <ul class="ach"></ul></section>
       <section class="card c3 reveal" id="target" style="--d:.1s" data-tilt data-achieved="" data-target="" data-unit="Tk" data-title="Fundraising Target" data-title-bn="অনুদান লক্ষ্য">
         <h2 id="tgtTitle">Fundraising Target</h2><div class="pct"><span id="pctNum">0</span>%</div><div class="meter"><i id="meterFill"></i></div><div class="tgt-row"><span id="tgtDone"></span><span id="tgtGoal"></span></div>
       </section>
@@ -497,16 +509,17 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <section class="card c6 reveal" id="support">
         <h2 data-bn="পাশে দাঁড়ান">Support us</h2>
         <div class="vals">
-          <div><div class="ico">💚</div><h3 data-bn="অনুদান">Donate</h3><p style="color:var(--soft)" data-bn="আপনার অনুদান সরাসরি গ্রামের শিক্ষা ও দক্ষতার কাজে লাগবে। অনুদানের মাধ্যম শীঘ্রই জানানো হবে।">Your donation goes straight into village education and skills. Payment details coming soon.</p></div>
+          <div><div class="ico">💚</div><h3 data-bn="অনুদান">Donate</h3><p id="donNote" style="color:var(--soft)" data-bn="আপনার অনুদান সরাসরি গ্রামের শিক্ষা ও দক্ষতার কাজে লাগবে। অনুদানের মাধ্যম শীঘ্রই জানানো হবে।">Your donation goes straight into village education and skills. Payment details coming soon.</p></div>
           <div><div class="ico">🙋</div><h3 data-bn="স্বেচ্ছাসেবক">Volunteer</h3><p style="color:var(--soft)" data-bn="সময় ও দক্ষতা দিয়ে আমাদের কাজে যোগ দিন।">Join us with your time and skills.</p></div>
-          <div><div class="ico">📣</div><h3 data-bn="ছড়িয়ে দিন">Spread the word</h3><p style="color:var(--soft)" data-bn="বন্ধু ও পরিবারের কাছে শেখরের কথা পৌঁছে দিন।">Tell friends and family about Shekhar.</p></div>
+          <div><div class="ico">📣</div><h3 data-bn="ছড়িয়ে দিন">Spread the word</h3><p style="color:var(--soft)" data-bn="বন্ধু ও পরিবারের কাছে শেকড়ের কথা পৌঁছে দিন।">Tell friends and family about Shekor.</p></div>
         </div>
+        <div class="chips" id="donBox" hidden style="margin-top:14px"></div>
         <div class="cta"><a class="btn solid" data-link="whatsapp" data-bn="অনুদান বা যোগদানের জন্য জানান">Ask about donating or joining</a></div>
       </section>
 
       <section class="card c6 reveal" id="faq">
         <h2 data-bn="সাধারণ প্রশ্ন">FAQ</h2>
-        <details class="faq"><summary data-bn="শেকড় কী কাজ করে?">What does Shekor do?</summary><p data-bn="আমরা গ্রামে শিক্ষা এবং কর্মসংস্থান ও দক্ষতা উন্নয়নের কাজ করি।">We work on education and livelihood skills in villages.</p></details>
+        <details class="faq"><summary data-bn="শেকড় কী কাজ করে?">What does Shekor do?</summary><p data-bn="আমরা গ্রামে শিক্ষা এবং কর্মসংস্থান ও দক্ষতা উন্নয়নের কাজ করি।">We work on education and livelihood skills in villages.</p></details>
         <details class="faq"><summary data-bn="কীভাবে স্বেচ্ছাসেবক হব?">How can I volunteer?</summary><p data-bn="হোয়াটসঅ্যাপে বা নিচের যোগাযোগ ফর্মে আমাদের জানান।">Message us on WhatsApp or use the contact form below.</p></details>
         <details class="faq"><summary data-bn="কীভাবে অনুদান দেব?">How can I donate?</summary><p data-bn="অনুদানের মাধ্যম শীঘ্রই এখানে জানানো হবে। এখনই জানতে চাইলে আমাদের মেসেজ করুন।">Donation methods will be listed here soon. Message us to ask now.</p></details>
         <details class="faq"><summary data-bn="খবর কোথায় পড়ব?">Where can I read news?</summary><p data-bn="পেজের উপরের মেনু থেকে খবর-এ যান।">Open News from the menu at the top of the page.</p></details>
@@ -514,12 +527,8 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
       <section class="card c6 reveal" id="gallery">
         <h2 data-bn="গ্যালারি">Gallery</h2>
-        <div class="gallery">
-          <figure><button class="ph" type="button" aria-label="Open photo 1">📚<img src="photo1.jpg" alt="Gallery photo 1" loading="lazy" onerror="this.remove()"></button><figcaption data-bn="শিক্ষাকেন্দ্র (এখানে নিজের ছবি বসবে)">Learning centre (your photo goes here)</figcaption></figure>
-          <figure><button class="ph" type="button" aria-label="Open photo 2">🛠️<img src="photo2.jpg" alt="Gallery photo 2" loading="lazy" onerror="this.remove()"></button><figcaption data-bn="দক্ষতা প্রশিক্ষণ">Skill training</figcaption></figure>
-          <figure><button class="ph" type="button" aria-label="Open photo 3">🏡<img src="photo3.jpg" alt="Gallery photo 3" loading="lazy" onerror="this.remove()"></button><figcaption data-bn="গ্রামের মানুষ">Village people</figcaption></figure>
-          <figure><button class="ph" type="button" aria-label="Open photo 4">🙋<img src="photo4.jpg" alt="Gallery photo 4" loading="lazy" onerror="this.remove()"></button><figcaption data-bn="স্বেচ্ছাসেবক">Volunteers</figcaption></figure>
-        </div>
+        <div class="gallery" id="galleryGrid"></div>
+        <p class="none" id="galNone" hidden data-bn="ছবি শীঘ্রই যোগ হবে।">Photos coming soon.</p>
       </section>
 
       <section class="card c6 reveal" id="contact">
@@ -532,7 +541,8 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
               <a class="btn solid" data-link="whatsapp" data-bn="হোয়াটসঅ্যাপে চ্যাট করুন">Chat on WhatsApp</a>
               <button class="btn" type="button" id="vcardBtn2" data-bn="কন্টাক্ট সেভ করুন">Save Contact</button>
             </div>
-            <p style="color:var(--soft);margin-top:14px">📍 <span data-bn="আপনার গ্রাম, উপজেলা, জেলা">Your village, Upazila, District</span></p>
+            <p style="color:var(--soft);margin-top:14px">📍 <span id="addr" data-bn="আপনার গ্রাম, উপজেলা, জেলা">Your village, Upazila, District</span></p>
+            <p id="phoneLine" hidden style="color:var(--soft)">📞 <a href="#"></a></p>
           </div>
           <form id="cf" novalidate>
             <label><span data-bn="আপনার নাম">Your name</span><input type="text" name="name" required autocomplete="name"></label>
@@ -559,7 +569,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <div class="art-list" id="artList"></div>
   </section>
 
-  <footer>&copy; <span id="year"></span>শেকড়</footer>
+  <footer>&copy; <span id="year"></span> শেকড় · <span data-bn="শেকড় হোক শক্তি, স্বপ্ন হোক গন্তব্য।">Let roots be our strength, let dreams be our destination.</span></footer>
 </div>
 
 <button class="totop" id="totop" type="button" aria-label="Back to top">
@@ -599,37 +609,46 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 </div>
 
 <script>
-  // ===== NIJER TOTTHO EKHANE DIN =====
-  const WHATSAPP_NUMBER = "8801XXXXXXXXX";
+  // ===== SETTINGS: এখানে নিজের তথ্য দিন (শুধু "" এর ভেতরের লেখা বদলান) =====
+  const WHATSAPP_NUMBER = "8801XXXXXXXXX";   // দেশের কোডসহ, + বা স্পেস ছাড়া
+  const PHONE           = "";                // সাইটে দেখানোর ফোন নম্বর, যেমন "+8801XXXXXXXXX" (ফাঁকা থাকলে দেখাবে না)
+  const EMAIL           = "info@yourorg.org";
   const FACEBOOK_URL    = "https://facebook.com";
   const LINKEDIN_URL    = "";
-  const EMAIL           = "foundation.shekor@gmail.com";
-  // Contact form: formspree.io theke pawa link boshan (jemon "https://formspree.io/f/abcdwxyz").
-  // Khali rakhle "Send" chaple email app khule jabe.
+  const ADDRESS         = { bn: "আপনার গ্রাম, উপজেলা, জেলা", en: "Your village, Upazila, District" };
+  // অনুদানের তথ্য: যেটা দেবেন শুধু সেটাই সাইটে দেখাবে। যেমন bkash: "01XXXXXXXXX (Personal)"
+  const DONATION        = { bkash: "", nagad: "", bank: "" };
+  // যোগাযোগ ফর্ম: formspree.io এর লিংক বসালে মেসেজ সরাসরি ইমেইলে আসবে। ফাঁকা থাকলে ইমেইল অ্যাপ খুলবে।
   const FORM_ENDPOINT   = "";
+  // গ্যালারি: GitHub Pages এ থাকলে নিচের দুটো ফাঁকা রাখলেই চলবে (নিজে থেকে ধরে নেবে)।
+  // অন্য জায়গায় (Vercel, Netlify) হোস্ট করলে নিজের GitHub username ও repository নাম দিন।
+  const GITHUB_USER     = "";
+  const GITHUB_REPO     = "";
+  const GITHUB_BRANCH   = "";                // ফাঁকা থাকলে মূল ব্রাঞ্চ
+  const GALLERY_DIR     = "images/gallery";
+  const GALLERY_FILES   = [];                // ব্যাকআপ: ["photo1.jpg","photo2.jpg"]
 
-  // ===== TESTIMONIAL (dealer / retailer / senior er mantobbo) =====
-  // Onumoti niye nijer lekha jog korun. Khali thakle Testimonials card lukiye thakbe. Jemon:
-  // { quote: "Rasel is honest and always on time.", name: "Name Here", role: "Dealer, Hajiganj" },
+  // ===== মতামত (testimonials) =====
+  // অনুমতি নিয়ে কারও মতামত যোগ করতে নিচের [ ] এর ভেতরে এভাবে লিখুন (খালি থাকলে কার্ডটি লুকিয়ে থাকবে):
+  // { quote: "শেকড়ের কাজ আমাদের গ্রামে অনেক পরিবর্তন এনেছে।", name: "নাম", role: "গ্রাম, উপজেলা" },
   const TESTIMONIALS = [
   ];
 
-  // ===== ARTICLE (BACKUP LIST) =====
-  // Ekhon notun article admin panel (yoursite/admin) theke lekha hoy, ar seta articles.json file e jomay.
-  // articles.json file pawa na gele (jemon internet chhara file khulle) tokhon nicher list ta dekhabe.
-  // Notun article likhte: nicher { ... } block ta copy kore NIJER UPORE (list er shurute) boshan, tarpor ei , chinho diye alada korun.
-  // Bangla te likhleo hobe. Prottek paragraph ek ta "..." er bhitore. "## " diye shuru korle seta sub-heading hoy.
-  // Ekdom shob article muche felle Articles section o menu theke lukiye jabe.
+  // ===== খবর / গল্প (News) =====
+  // নতুন খবর যোগ করতে নিচের { ... } ব্লকটি কপি করে নিজের উপরে (লিস্টের শুরুতে) বসান, শেষে কমা (,) দিন।
+  // id: ছোট ইংরেজি শব্দ (স্পেস ছাড়া), date: বছর-মাস-দিন। বাংলায় লিখলেও হবে।
+  // প্রতিটি প্যারাগ্রাফ আলাদা "..." এর ভেতরে। "## " দিয়ে শুরু করলে সাব-হেডিং, "- " দিয়ে শুরু করলে তালিকা হয়।
+  // সব খবর মুছে দিলে মেনু ও খবরের অংশ নিজে থেকে লুকিয়ে যাবে।
   var ARTICLES = [
     {
-      id: "shekhar-begins",
-      title: "শেখরের যাত্রা শুরু",
+      id: "shekor-begins",
+      title: "শেকড়ের যাত্রা শুরু",
       category: "News",
       date: "2026-12-09",
       summary: "গ্রামের শিক্ষা ও কর্মসংস্থান নিয়ে আমাদের নতুন পথচলা শুরু হলো।",
       image: "",
       body: [
-        "গ্রামের উন্নয়নের স্বপ্ন নিয়ে আজ শুরু হলো শেখরের পথচলা।",
+        "গ্রামের উন্নয়নের স্বপ্ন নিয়ে আজ শুরু হলো শেকড়ের পথচলা।",
         "আমরা বিশ্বাস করি, গ্রামের মানুষের কথা আগে শুনতে হবে। তাই প্রথম ধাপে আমরা গ্রামে গিয়ে মানুষের প্রয়োজন বুঝব।",
         "## আমাদের প্রথম দুই লক্ষ্য",
         "- শিশুদের জন্য শিক্ষাকেন্দ্র ও পড়াশোনায় সহায়তা",
@@ -660,7 +679,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       fillAll: "Please fill in all fields.", badMail: "Please enter a valid email.", opening: "Opening your email app...",
       sending: "Sending...", sent: "Thank you! Your message has been sent.", fail: "Could not send. Please use WhatsApp instead.",
       net: "Network error. Please use WhatsApp instead.", copied: "Link copied", qrFail: "QR code could not load. Please use the link below.",
-      shareText: "Shekhar | Village Development Organisation"
+      shareText: "Shekor | Village Development Organisation"
     },
     bn: {
       read: "\u0986\u09b0\u09cd\u099f\u09bf\u0995\u09c7\u09b2 \u09aa\u09a1\u09bc\u09c1\u09a8 \u2192", allArt: "\u2190 \u09b8\u09ac \u0986\u09b0\u09cd\u099f\u09bf\u0995\u09c7\u09b2", shareWa: "\u09b9\u09cb\u09af\u09bc\u09be\u099f\u09b8\u0985\u09cd\u09af\u09be\u09aa\u09c7 \u09b6\u09c7\u09af\u09bc\u09be\u09b0 \u0995\u09b0\u09c1\u09a8", search: "\u0986\u09b0\u09cd\u099f\u09bf\u0995\u09c7\u09b2 \u0996\u09c1\u0981\u099c\u09c1\u09a8",
@@ -668,7 +687,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       fillAll: "\u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u09b8\u09ac \u0998\u09b0 \u09aa\u09c2\u09b0\u09a3 \u0995\u09b0\u09c1\u09a8\u0964", badMail: "\u09b8\u09a0\u09bf\u0995 \u0987\u09ae\u09c7\u0987\u09b2 \u09a6\u09bf\u09a8\u0964", opening: "\u0986\u09aa\u09a8\u09be\u09b0 \u0987\u09ae\u09c7\u0987\u09b2 \u0985\u09cd\u09af\u09be\u09aa \u0996\u09c1\u09b2\u099b\u09c7...",
       sending: "\u09aa\u09be\u09a0\u09be\u09a8\u09cb \u09b9\u099a\u09cd\u099b\u09c7...", sent: "\u09a7\u09a8\u09cd\u09af\u09ac\u09be\u09a6! \u0986\u09aa\u09a8\u09be\u09b0 \u09ac\u09be\u09b0\u09cd\u09a4\u09be \u09aa\u09be\u09a0\u09be\u09a8\u09cb \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964", fail: "\u09aa\u09be\u09a0\u09be\u09a8\u09cb \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u09b9\u09cb\u09af\u09bc\u09be\u099f\u09b8\u0985\u09cd\u09af\u09be\u09aa\u09c7 \u09b2\u09bf\u0996\u09c1\u09a8\u0964",
       net: "\u09a8\u09c7\u099f\u0993\u09af\u09bc\u09be\u09b0\u09cd\u0995 \u09b8\u09ae\u09b8\u09cd\u09af\u09be\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u09b9\u09cb\u09af\u09bc\u09be\u099f\u09b8\u0985\u09cd\u09af\u09be\u09aa\u09c7 \u09b2\u09bf\u0996\u09c1\u09a8\u0964", copied: "\u09b2\u09bf\u0982\u0995 \u0995\u09aa\u09bf \u09b9\u09af\u09bc\u09c7\u099b\u09c7", qrFail: "QR \u0995\u09cb\u09a1 \u09b2\u09cb\u09a1 \u09b9\u09af\u09bc\u09a8\u09bf\u0964 \u09a8\u09bf\u099a\u09c7\u09b0 \u09b2\u09bf\u0982\u0995 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8\u0964",
-      shareText: "শেখর | গ্রাম উন্নয়ন সংস্থা"
+      shareText: "শেকড় | গ্রাম উন্নয়ন সংস্থা"
     }
   };
   const t = function (k) { return (STR[lang] && STR[lang][k]) || STR.en[k] || k; };
@@ -706,7 +725,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
   // links
   const links = {
-    whatsapp: "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hello, I found Shekhar through your website."),
+    whatsapp: "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hello, I found Shekor through your website."),
     facebook: FACEBOOK_URL, linkedin: LINKEDIN_URL, email: "mailto:" + EMAIL
   };
   $$("[data-link]").forEach(function (el) {
@@ -1193,7 +1212,7 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     });
     $("#qrDl").addEventListener("click", function () {
       var c = qrBox.querySelector("canvas"); if (!c) return;
-      var a = document.createElement("a"); a.href = c.toDataURL("image/png"); a.download = "shekhar-qr.png";
+      var a = document.createElement("a"); a.href = c.toDataURL("image/png"); a.download = "shekor-qr.png";
       document.body.appendChild(a); a.click(); a.remove();
     });
     $("#nativeShare").addEventListener("click", function () {
@@ -1202,7 +1221,49 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   })();
 
   // app install (PWA) + apply saved language
+  // settings -> page
+  (function () {
+    var a = document.getElementById("addr");
+    if (a) { a.setAttribute("data-bn", ADDRESS.bn); a.textContent = ADDRESS.en; }
+    var p = document.getElementById("phoneLine");
+    if (p && PHONE) { p.hidden = false; var pa = p.querySelector("a"); pa.href = "tel:" + PHONE.replace(/[^+\d]/g, ""); pa.textContent = PHONE; }
+    var d = [["bKash", DONATION.bkash], ["Nagad", DONATION.nagad], ["Bank", DONATION.bank]].filter(function (x) { return x[1]; });
+    var box = document.getElementById("donBox");
+    if (box && d.length) {
+      d.forEach(function (x) { var sp = document.createElement("span"); sp.className = "now"; sp.textContent = x[0] + ": " + x[1]; box.appendChild(sp); });
+      box.hidden = false; var nt = document.getElementById("donNote"); if (nt) nt.hidden = true;
+    }
+  })();
   applyLang(lang);
+
+  // ===== গ্যালারি: images/gallery ফোল্ডারের ছবি নিজে থেকে আসে =====
+  (function () {
+    var grid = $("#galleryGrid"), none = $("#galNone"), IMG = /\.(jpe?g|png|webp|gif|avif)$/i;
+    var user = GITHUB_USER, repo = GITHUB_REPO, host = location.hostname;
+    if ((!user || !repo) && /\.github\.io$/.test(host)) { user = host.split(".")[0]; repo = location.pathname.split("/")[1] || host; }
+    function nice(n) { return n.replace(/\.[^.]+$/, "").replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " "); }
+    function render(files, caps) {
+      files = files.filter(function (f) { return IMG.test(f); });
+      none.hidden = files.length > 0;
+      files.forEach(function (f) {
+        var fig = document.createElement("figure"), b = document.createElement("button"), im = document.createElement("img"), c = document.createElement("figcaption");
+        b.className = "ph"; b.type = "button"; b.setAttribute("aria-label", "Open photo");
+        im.src = GALLERY_DIR + "/" + encodeURIComponent(f); im.alt = nice(f); im.loading = "lazy"; im.onerror = function () { fig.remove(); };
+        c.textContent = (caps && caps[f]) || nice(f);
+        b.appendChild(im); fig.appendChild(b); fig.appendChild(c); grid.appendChild(fig);
+      });
+    }
+    function list() {
+      if (!user || !repo) return Promise.reject();
+      var url = "https://api.github.com/repos/" + user + "/" + repo + "/contents/" + GALLERY_DIR + (GITHUB_BRANCH ? "?ref=" + GITHUB_BRANCH : "");
+      return fetch(url).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (j) { return j.filter(function (x) { return x.type === "file"; }).map(function (x) { return x.name; }); });
+    }
+    list().catch(function () { return GALLERY_FILES; }).then(function (files) {
+      return fetch(GALLERY_DIR + "/captions.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+        .then(function (caps) { render(files || [], caps); });
+    });
+  })();
 
   // lightbox
   var lb = $("#lb"), lbi = $("#lbi"), lbc = $("#lbc"), cur = 0, items = [];
@@ -1216,12 +1277,9 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     lb.classList.add("open");
   }
   function closeLb() { lb.classList.remove("open"); }
-  $$(".gallery .ph").forEach(function (b) {
-    b.addEventListener("click", function () {
-      collect();
-      var i = items.indexOf(b.closest("figure"));
-      if (i > -1) show(i);
-    });
+  $(".gallery").addEventListener("click", function (e) {
+    var b = e.target.closest(".ph"); if (!b) return;
+    collect(); var i = items.indexOf(b.closest("figure")); if (i > -1) show(i);
   });
   $("#lbx").addEventListener("click", closeLb);
   $("#lbp").addEventListener("click", function () { show(cur - 1); });
@@ -1236,12 +1294,12 @@ html::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
   // save contact (vCard)
   function saveContact() {
-    var v = ["BEGIN:VCARD", "VERSION:3.0", "FN:শেখর", "N:শেখর;;;;", "ORG:শেখর",
+    var v = ["BEGIN:VCARD", "VERSION:3.0", "FN:শেকড়", "N:শেকড়;;;;", "ORG:শেকড়",
       "TITLE:Village Development Organisation", "TEL;TYPE=CELL:+" + WHATSAPP_NUMBER, "EMAIL:" + EMAIL,
       "URL:" + location.href.split("#")[0], "END:VCARD"].join("\r\n");
     var blob = new Blob([v], { type: "text/vcard" });
     var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob); a.download = "Shekhar.vcf";
+    a.href = URL.createObjectURL(blob); a.download = "Shekor.vcf";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   }
