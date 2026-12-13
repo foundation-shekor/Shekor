@@ -174,6 +174,7 @@ footer a{display:block;color:var(--soft);text-decoration:none;padding:3px 0}foot
 .mb{background:var(--panel);border:1px solid var(--line);border-radius:24px;max-width:720px;width:100%;overflow:hidden;position:relative}
 .mb .pic{aspect-ratio:16/9}.mb .bdy{padding:22px 24px 28px}.mb p{margin:10px 0}
 .mx{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#111;font-size:1.5rem;cursor:pointer;z-index:3}
+.mb h3.bh{margin:24px 0 2px;color:var(--accent);font-size:1.15rem}.mb blockquote{border-left:3px solid var(--accent);padding:4px 0 4px 16px;margin:12px 0;color:var(--soft)}
 .mb.im{background:transparent;border:0;max-width:900px}.mb.im img{width:100%;border-radius:16px;display:block}
 .mb.sh{max-width:380px;text-align:center;padding:30px 22px 22px}
 .qr{display:inline-block;background:#fff;padding:14px;border-radius:16px;min-width:100px;min-height:100px;color:#333;font-size:.85rem}
@@ -281,7 +282,7 @@ html.cursor .cd1,html.cursor .cd2{opacity:1}
 <section class="sec" id="about"><div class="wrap">
   <h2 class="st rv" data-t="n_about"></h2><p class="ss rv" data-t="tag"></p>
   <div class="bento">
-    <div class="card c4 rv"><h2 class="k" data-t="ab1t"></h2><p data-t="ab1p"></p><p data-t="ab1q"></p></div>
+    <div class="card c4 rv"><h2 class="k" data-t="ab1t"></h2><p data-t="ab1p"></p><p data-t="ab1r"></p><p data-t="ab1q"></p></div>
     <div class="card c2 stat rv" style="--d:.1s"><div class="num"><span data-count="2" data-dec="0">2</span></div><div class="soft" data-t="st1"></div></div>
     <div class="card c3 rv"><h2 class="k" data-t="vis_t"></h2><p class="big" data-t="vis_p"></p></div>
     <div class="card c3 rv" style="--d:.1s"><h2 class="k" data-t="val_t"></h2><p class="big" data-t="val_p"></p></div>
@@ -345,10 +346,10 @@ var S=window.SITE||{},lang="bn",$=function(s){return document.querySelector(s)},
 try{var x=localStorage.getItem("lg");if(x==="en"||x==="bn")lang=x}catch(e){}
 var T={
 bn:{name:"শেকড়",tag:"শেকড় হোক শক্তি, স্বপ্ন হোক গন্তব্য।",donate:"দান করুন",learn:"আরও জানুন",n_home:"হোম",n_about:"আমাদের সম্পর্কে",n_prog:"কার্যক্রমসমূহ",n_gal:"গ্যালারি",n_join:"আমাদের সাথে যুক্ত হোন",n_blog:"ব্লগ",n_not:"নোটিশ",n_con:"যোগাযোগ",
-h_p:"শেকড় গ্রামভিত্তিক একটি সামাজিক উন্নয়ন সংস্থা। শিক্ষা ও কর্মসংস্থানের মাধ্যমে আমরা গ্রামের প্রতিটি পরিবারের জীবনে বদল আনতে চাই।",reg:"নিবন্ধন নম্বর: ",
+h_p:"এটি বড়দৈল গ্রামের একটি উন্নয়নমূলক ও অরাজনৈতিক সংগঠন। শিক্ষা ও কর্মসংস্থানের মাধ্যমে আমরা গ্রামের প্রতিটি পরিবারের জীবনে বদল আনতে চাই।",reg:"নিবন্ধন নম্বর: ",
 d_t:"আপনার অনুদান প্রদান করুন",d_fund:"তহবিল",d_c:"মোবাইল / ইমেইল",d_cp:"মোবাইল নম্বর / ইমেইল লিখুন",d_a:"পরিমাণ (৳)",d_ap:"সংখ্যায় লিখুন",d_note:"বোতাম চাপলে হোয়াটসঅ্যাপে আমাদের কাছে আপনার অনুদানের বার্তা যাবে।",d_fill:"অনুগ্রহ করে সব ঘর পূরণ করুন।",d_ok:"হোয়াটসঅ্যাপ খুলছে...",
 pl_s:"আমাদের তিনটি স্তম্ভ",p1t:"শিক্ষা",p1p:"শিশুদের জন্য শিক্ষাকেন্দ্র, পড়াশোনায় সহায়তা ও বৃত্তি।",p2t:"কর্মসংস্থান ও দক্ষতা",p2p:"হাতে-কলমে প্রশিক্ষণ, কৃষি ও ছোট ব্যবসায় সহায়তা।",p3t:"আত্মনির্ভর গ্রাম",p3p:"ভবিষ্যতে স্বাস্থ্য, নারী ক্ষমতায়ন, বিশুদ্ধ পানি ও পরিবেশের কাজ।",
-ab1t:"আমরা কারা",ab1p:"শেকড় - চাঁদপুর জেলার কচুয়া থানার বড়দৈল গ্রামভিত্তিক একটি নতুন সামাজিক উন্নয়নমূলক সংগঠন।",ab1q:"আমরা সদ্য যাত্রা শুরু করেছি। আপনার সহযোগিতা আমাদের প্রথম পদক্ষেপকে শক্ত করবে।",
+ab1t:"আমরা কারা",ab1p:"শেকড় - চাঁদপুর জেলার কচুয়া থানার বড়দৈল গ্রামভিত্তিক একটি নতুন সামাজিক উন্নয়নমূলক সংগঠন।",ab1r:"এটি বড়দৈল গ্রামের একটি উন্নয়নমূলক ও অরাজনৈতিক সংগঠন।",ab1q:"আমরা সদ্য যাত্রা শুরু করেছি। আপনার সহযোগিতা আমাদের প্রথম পদক্ষেপকে শক্ত করবে।",
 vis_t:"আমাদের স্বপ্ন",vis_p:"একটি আত্মনির্ভর বড়দৈল গ্রাম, যেখানে প্রতিটি শিশু কিশোর পড়াশোনার সুযোগ পাবে এবং প্রতিটি মানুষ সম্মানের সাথে রোজগার করতে পারবে।",val_t:"মূল্যবোধ",val_p:"একসাথে কাজ • সবাই সমান • স্বচ্ছতা",
 prog_t:"আমাদের কার্যক্রম",fund_t:"অনুদান তহবিলসমূহ",fund_s:"চলুন একসাথে পরিবর্তন আনি",more:"বিস্তারিত দেখুন",
 vid_b:"ভিডিও",vid_t:"আমাদের কার্যক্রম সম্পর্কে ভিডিও",join_t:"আমাদের সাথে যুক্ত হোন",join_s:"নিচের যে কোনো পদ্ধতিতে আমাদের সঙ্গে যুক্ত হয়ে গ্রামের উন্নয়নে ভূমিকা রাখতে পারেন।",
@@ -356,10 +357,10 @@ j1:"নিয়মিত দাতা",j2:"আজীবন ও দাতা স
 gal_t:"ছবিসমূহ",gal_n:"ছবি শীঘ্রই যোগ হবে।",blog_t:"ব্লগসমূহ",not_t:"নোটিশ",chat:"হোয়াটসঅ্যাপে চ্যাট করুন",f_name:"আপনার নাম",f_msg:"বার্তা",send:"বার্তা পাঠান",c_ok:"আপনার অ্যাপ খুলছে...",
 nl_t:"নিয়মিত খবর পেতে ইমেইল দিন",nl_p:"ইমেইল লিখুন",nl_b:"সাবস্ক্রাইব",f_p:"শিক্ষা ও কর্মসংস্থানের মাধ্যমে গ্রামের মানুষের পাশে দাঁড়ানোর একটি নতুন উদ্যোগ।",f_menu:"মেনু",f_join:"যুক্ত হোন",f_oth:"অন্যান্য"},
 en:{name:"Shekor",tag:"Let roots be our strength, let dreams be our destination.",donate:"Donate",learn:"Learn more",n_home:"Home",n_about:"About us",n_prog:"Programs",n_gal:"Gallery",n_join:"Join us",n_blog:"Blog",n_not:"Notices",n_con:"Contact",
-h_p:"Shekor is a village-based social development organisation. Through education and livelihood we want to change the lives of village families.",reg:"Registration no: ",
+h_p:"This is a development-focused, non-political organisation of Borodoil village. Through education and livelihood we want to change the lives of village families.",reg:"Registration no: ",
 d_t:"Make your donation",d_fund:"Fund",d_c:"Mobile / Email",d_cp:"Enter mobile number / email",d_a:"Amount (৳)",d_ap:"Enter amount",d_note:"Pressing the button sends your donation message to us on WhatsApp.",d_fill:"Please fill in all fields.",d_ok:"Opening WhatsApp...",
 pl_s:"Our three pillars",p1t:"Education",p1p:"Learning centres, study support and scholarships for children.",p2t:"Livelihood & skills",p2p:"Hands-on training, farming and small business support.",p3t:"Self-reliant villages",p3p:"Later: health, women's empowerment, clean water and environment.",
-ab1t:"Who we are",ab1p:"Shekor is a new village-based social development organisation in Borodoil village, Kachua, Chandpur district.",ab1q:"We have just begun our journey. Your support will make our first steps strong.",
+ab1t:"Who we are",ab1p:"Shekor is a new village-based social development organisation in Borodoil village, Kachua, Chandpur district.",ab1r:"This is a development-focused, non-political organisation of Borodoil village.",ab1q:"We have just begun our journey. Your support will make our first steps strong.",
 vis_t:"Our vision",vis_p:"A self-reliant Borodoil village where every child and teenager can study and every person can earn with dignity.",val_t:"Values",val_p:"Working together • Everyone is equal • Transparency",
 prog_t:"Our programs",fund_t:"Donation funds",fund_s:"Let's bring change together",more:"View details",
 vid_b:"Video",vid_t:"Video about our work",join_t:"Join us",join_s:"Join us in any way below and play a part in village development.",
@@ -376,7 +377,8 @@ function wa(txt){return "https://wa.me/"+(S.whatsapp||"")+"?text="+encodeURIComp
 function modal(node,cls){var b=$("#mbx");b.className="mb "+(cls||"");b.textContent="";var x=el("button","mx","×");x.onclick=closeM;b.appendChild(x);b.appendChild(node);$("#md").classList.add("on")}
 function closeM(){$("#md").classList.remove("on")}
 $("#md").onclick=function(e){if(e.target===this)closeM()};addEventListener("keydown",function(e){if(e.key==="Escape"){closeM();document.body.classList.remove("open")}});
-function detail(it){var f=document.createDocumentFragment();f.appendChild(pic(it.image,"🌱"));var b=el("div","bdy");b.appendChild(el("h3","",L(it.title)));if(it.date)b.appendChild(el("div","dt",fd(it.date)));P(it.body||it.text).forEach(function(p){b.appendChild(el("p","",p))});f.appendChild(b);modal(f)}
+function rich(t,n){var re=/\*\*([^*]+)\*\*/g,l=0,m;while((m=re.exec(t))){if(m.index>l)n.appendChild(document.createTextNode(t.slice(l,m.index)));n.appendChild(el("strong","",m[1]));l=re.lastIndex}if(l<t.length)n.appendChild(document.createTextNode(t.slice(l)))}
+function detail(it){var f=document.createDocumentFragment();f.appendChild(pic(it.image,"🌱"));var b=el("div","bdy");b.appendChild(el("h3","",L(it.title)));if(it.date)b.appendChild(el("div","dt",fd(it.date)));P(it.body||it.text).forEach(function(p){var m=/^## (.*)$/.exec(p),q=/^> (.*)$/.exec(p),n=m?el("h3","bh"):q?el("blockquote"):el("p");rich(m?m[1]:q?q[1]:p,n);b.appendChild(n)});f.appendChild(b);modal(f)}
 function car(id,items,mk){var c=$("#"+id);c.textContent="";items.forEach(function(it){var d=el("div","it");mk(d,it);c.appendChild(d)});c.classList.add("car")}
 $$(".ar").forEach(function(b){b.onclick=function(){var c=$("#"+b.dataset.c);c.scrollBy({left:(b.classList.contains("l")?-1:1)*c.clientWidth*.8,behavior:"smooth"})}});
 function body(d,it,tag,btn,fn){d.appendChild(pic(it.image,"🌱"));var b=el("div","ib");if(tag)b.appendChild(el("span","tgx",tag));b.appendChild(el("h3","",L(it.title)));b.appendChild(el("p","",L(it.text)));if(it.date)b.appendChild(el("span","dt",fd(it.date)));var k=el("button","btn sm",btn);k.type="button";k.onclick=fn;b.appendChild(k);d.appendChild(b)}
