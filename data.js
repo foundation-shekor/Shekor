@@ -19,6 +19,37 @@ window.SITE = {
   // ---- গ্যালারি: ছবির নাম gallery-01-নাম.jpg দিয়ে আপলোড করলেই আসবে। Vercel/Netlify তে থাকলে username/repo দিন (GitHub Pages এ ফাঁকা রাখুন) ----
   github: { user: "", repo: "", branch: "" },
 
+  // ---- আদর্শ, নিয়মাবলি ও সদস্য হওয়ার যোগ্যতা (লাইন বদলাতে/যোগ করতে সহজ) ----
+  aims: [
+    { bn: "মানবতার কল্যাণে কাজ করা।", en: "Work for the welfare of humanity." },
+    { bn: "অসহায় ও দরিদ্র মানুষের পাশে দাঁড়ানো।", en: "Stand by helpless and poor people." },
+    { bn: "শিক্ষা ও চিকিৎসা সহায়তা প্রদান করা।", en: "Provide education and medical assistance." },
+    { bn: "মাদক, সন্ত্রাস ও সামাজিক অপরাধের বিরুদ্ধে জনগণ ও সদস্যদের মধ্যে সচেতনতা তৈরি করা।", en: "Raise awareness among people and members against drugs, terrorism and social crime." },
+    { bn: "রক্তদান ও স্বেচ্ছাসেবামূলক কার্যক্রম পরিচালনা করা।", en: "Conduct blood donation and voluntary service activities." },
+    { bn: "সমাজে শান্তি, সম্প্রীতি ও ভ্রাতৃত্ব প্রতিষ্ঠা করা।", en: "Establish peace, harmony and brotherhood in society." },
+    { bn: "পরিবেশ রক্ষা ও পরিচ্ছন্নতা অভিযান পরিচালনা করা।", en: "Protect the environment and run cleanliness drives." },
+    { bn: "যুবসমাজকে ভালো কাজে উৎসাহিত করা।", en: "Encourage the youth to do good work." }
+  ],
+  rules: [
+    { bn: "সংগঠনের সকল সদস্যকে নিয়ম মেনে চলতে হবে।", en: "All members of the organisation must follow the rules." },
+    { bn: "প্রত্যেক সদস্যকে একে অপরের প্রতি সম্মান প্রদর্শন করতে হবে।", en: "Every member must show respect to one another." },
+    { bn: "কোনো সদস্য সংগঠনের নাম ব্যবহার করে ব্যক্তিগত সুবিধা নিতে পারবে না।", en: "No member may use the organisation's name for personal gain." },
+    { bn: "রাজনৈতিক দলীয় প্রভাবমুক্ত থেকে সামাজিক কাজ করতে হবে।", en: "Social work must be done free from political party influence." },
+    { bn: "সংগঠনের অর্থের হিসাব স্বচ্ছ রাখতে হবে।", en: "The organisation's financial accounts must be kept transparent." },
+    { bn: "প্রতি মাসে অন্তত একটি অনলাইন বা অফলাইন সভা হবে।", en: "At least one online or offline meeting will be held every month." },
+    { bn: "সংগঠনের সিদ্ধান্ত গণতান্ত্রিকভাবে গ্রহণ করতে হবে।", en: "Decisions of the organisation must be made democratically." },
+    { bn: "কোনো সদস্যের বিরুদ্ধে অভিযোগ এলে নিরপেক্ষ তদন্ত করতে হবে।", en: "If a complaint arises against any member, an impartial investigation must be conducted." },
+    { bn: "সংগঠনের গোপনীয় ও গুরুত্বপূর্ণ তথ্যের অপব্যবহার করা যাবে না।", en: "The organisation's confidential and important information must not be misused." },
+    { bn: "দায়িত্বে অবহেলা করলে সাংগঠনিক ব্যবস্থা নেওয়া হবে।", en: "Organisational action will be taken for negligence of duty." }
+  ],
+  eligibility: [
+    { bn: "সৎ, দায়িত্বশীল ও সমাজসেবামূলক মানসিকতা থাকতে হবে।", en: "Must be honest, responsible and have a social-service mindset." },
+    { bn: "সংগঠনের আদর্শ ও নিয়ম মেনে চলতে হবে।", en: "Must follow the organisation's ideals and rules." },
+    { bn: "অন্যের প্রতি শ্রদ্ধাশীল হতে হবে।", en: "Must be respectful to others." },
+    { bn: "অসামাজিক ও অপরাধমূলক কর্মকাণ্ড থেকে দূরে থাকতে হবে।", en: "Must stay away from antisocial and criminal activities." },
+    { bn: "সংগঠনের কার্যক্রমে সময় ও শ্রম দেওয়ার মানসিকতা থাকতে হবে।", en: "Must be willing to give time and effort to the organisation's activities." }
+  ],
+
   // ---- অনুদান তহবিল (নতুন যোগ করতে একটি { } ব্লক কপি করুন) ----
   funds: [
     { id: "edu",
@@ -51,42 +82,12 @@ window.SITE = {
       image: "program-skills.jpg" }
   ],
 
-  // ---- ব্লগ (নতুন লেখা উপরে বসান) ----
-  blogs: [
-    { date: "2026-12-13",
-      title: { bn: "শেকড় - একটি অরাজনৈতিক সংগঠনের প্রয়োজনীয়তা ইসলামের আলোকে", en: "Shekor: why a non-political organisation is needed, in the light of Islam" },
-      text: { bn: "ইসলাম মানুষের উপকারের ধর্ম। এই শিক্ষার উপর ভিত্তি করেই শেকড়ের মতো একটি অরাজনৈতিক সংগঠনের জন্ম।", en: "Islam is the religion of benefiting people. On this teaching, a non-political organisation like Shekor was born." },
-      body: { bn: [
-        "ইসলাম শুধু নামাজ রোজার ধর্ম নয়, ইসলাম হলো মানুষের উপকারের ধর্ম। ইসলাম আমাদের শিখিয়েছে শুধু নিজের জন্য বাঁচতে নয়, অন্যের জন্য বাঁচতে। আর এই শিক্ষার উপর ভিত্তি করেই শেকড়ের মতো একটি অরাজনৈতিক সংগঠনের জন্ম।",
-        "## ১. ইসলাম মানেই মানবসেবা",
-        "রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, **\"মানুষের মধ্যে আল্লাহর কাছে সবচেয়ে প্রিয় সে, যে মানুষের সবচেয়ে বেশি উপকার করে।\"**",
-        "একজন অসহায় মানুষকে রক্ত দেওয়া, একজন গরীব ছাত্রকে বই কিনে দেওয়া, একজন ক্ষুধার্তকে খাবার দেওয়া - এগুলো ছোট কাজ মনে হলেও ইসলামের দৃষ্টিতে এগুলোই সবচেয়ে বড় ইবাদত। শেকড় এই কাজগুলোকেই সংগঠিতভাবে করার জন্য তৈরি হয়েছে।",
-        "## ২. ঐক্য ছাড়া শক্তি হয় না",
-        "আল্লাহ তাআলা পবিত্র কুরআনে বলেছেন:",
-        "> \"তোমরা সবাই আল্লাহর রশিকে শক্তভাবে ধরে রাখো, পরস্পর বিচ্ছিন্ন হয়ো না।\" - সূরা আলে ইমরান: ১০৩",
-        "একা একা কেউ সমাজ বদলাতে পারে না। গাছ যেমন শেকড় ছাড়া দাঁড়িয়ে থাকতে পারে না, তেমনি সমাজও ঐক্য ছাড়া টিকে থাকতে পারে না। শেকড় সংগঠন যুবকদেরকে এক সুতায় গেঁথে সেই ঐক্য তৈরি করবে।",
-        "## ৩. অরাজনৈতিক হওয়াটাই ইসলামিক",
-        "ইসলামে খেদমতের কোনো দল হয় না। অসহায় মানুষটি হিন্দু হোক কিংবা মুসলিম, তার সেবা করাই ইসলাম।",
-        "রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম মদিনায় শুধু মুসলমানদের নিয়ে সংগঠন করেননি, সবার জন্য **মদিনা সনদ** করেছিলেন। শেকড় অরাজনৈতিক হওয়ায় এখানে ক্ষমতার লোভ, মারামারি, হিংসা থাকবে না। থাকবে শুধু নিঃস্বার্থ খেদমত। আর নিঃস্বার্থ খেদমতই ইসলামে সবচেয়ে বড় ইবাদত।",
-        "## ৪. যুবকদেরকে খারাপ পথ থেকে বাঁচানো",
-        "আজকের যুবসমাজ নেশা, মোবাইল আসক্তি, অশ্লীলতা আর বেকারত্বে ডুবে যাচ্ছে। ইসলাম বলে, যৌবনকাল আল্লাহর দেওয়া সবচেয়ে বড় আমানত। এই সময়টাকে ভালো কাজে লাগানোই হলো আসল সফলতা।",
-        "শেকড় যুবকদেরকে একটি সুন্দর পরিবেশ দিবে, যেখানে তারা খারাপ কাজ থেকে বেঁচে ভালো কাজে ব্যস্ত থাকবে। এটা এক প্রকার দাওয়াতের কাজ।",
-        "## ৫. শেকড় নামটাই ইসলামিক",
-        "গাছের শেকড় যত মজবুত হয়, গাছ তত মজবুত হয়। আমাদের শেকড় হলো **ঈমান, পরিবার, সমাজ আর মাটি**। শেকড় ভুলে গেলে মানুষ ভেসে যায়। শেকড় সংগঠন মানুষকে তার শেকড়ের কথা মনে করিয়ে দিবে।",
-        "**পরিশেষে বলা যায়,** শেকড় শুধু একটি সংগঠন নয়, এটি একটি সদকায়ে জারিয়া। আজ তুমি একটি রক্ত দিলে, একজন ছাত্রকে বই কিনে দিলে, একজন অসহায়কে সাহায্য করলে, কেয়ামত পর্যন্ত তার সওয়াব তুমি পেতে থাকবে ইনশাআল্লাহ।",
-        "**শেকড় হোক শক্তি, স্বপ্ন হোক গন্তব্য।**"
-] },
-      image: "blog-why-shekor.jpg" },
-    { date: "2026-12-09",
-      title: { bn: "শেকড়ের যাত্রা শুরু", en: "Shekor begins" },
-      text: { bn: "গ্রামের শিক্ষা ও কর্মসংস্থান নিয়ে আমাদের নতুন পথচলা শুরু হলো।", en: "Our new journey for village education and livelihood has begun." },
-      body: { bn: ["গ্রামের উন্নয়নের স্বপ্ন নিয়ে আজ শুরু হলো শেকড়ের পথচলা।", "আমরা বিশ্বাস করি, গ্রামের মানুষের কথা আগে শুনতে হবে। তাই প্রথম ধাপে আমরা গ্রামে গিয়ে মানুষের প্রয়োজন বুঝব।", "এই পথে আপনিও আমাদের সঙ্গী হতে পারেন।"],
-              en: ["Today Shekor begins its journey with a dream of village development.", "We believe village people must be heard first, so we will start by understanding their needs.", "You can walk with us on this path."] },
-      image: "blog-shekor-begins.jpg" }
-  ],
-
-  // ---- নোটিশ ----
-  notices: [
-    { date: "2026-12-11", title: { bn: "শেকড়ের ওয়েবসাইট চালু হয়েছে।", en: "The Shekor website is live." } }
-  ]
+  // ---- ব্লগ ও নোটিশ ----
+  // নতুন ব্লগ/নোটিশ আলাদা .md ফাইল হিসেবে আপলোড করুন (নিয়ম README তে)। ফাইলের নাম blog-… বা notice-… দিয়ে শুরু হতে হবে।
+  // নিচের তালিকা ব্যাকআপ: এখানে নাম লিখে রাখলে GitHub এর বাইরেও (যেমন অন্য হোস্টে) লেখা আসবে।
+  blogFiles: ["blog-why-shekor.md", "blog-shekor-begins.md"],
+  noticeFiles: ["notice-2026-12-11-website-live.md"],
+  // ছোট কিছু সরাসরি এখানেও দেওয়া যায় (ঐচ্ছিক): { date:"2026-12-20", title:{bn:"..."}, text:{bn:"..."}, body:{bn:["..."]} }
+  blogs: [],
+  notices: []
 };
